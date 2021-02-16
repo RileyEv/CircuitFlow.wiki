@@ -103,3 +103,7 @@ Pipeline does not need to know in advance all the tasks defined as a set of them
 ## Tasks only need the output Data Pointer type
 
 Tasks only need to state the type of the output, the input type can remain polymorphic. This is because the correct `fetch` method can be inferred at compile time.
+
+
+## What about this???
+https://github.com/freckle/graphula
